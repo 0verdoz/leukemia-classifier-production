@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "built": "src/build_corpus.py, Day 4 (2026-12-11)",
+  "correlation_stats": {
+    "min": 0.885,
+    "max": 0.959,
+    "mean": 0.915,
+    "median": 0.912,
+    "n_pairs": 105,
+    "all_positive": true
+  },
+  "n_passages": 19,
+  "passages": [
+    {
+      "id": "gene:214812_s_at",
+      "kind": "gene",
+      "probe": "214812_s_at",
+      "symbol": "MOB1A",
+      "title": "MOB1A (probe 214812_s_at)",
+      "text": "Probe 214812_s_at measures the gene MOB1A (MOB kinase activator 1A [Source:HGNC Symbol;Acc:HGNC:16015]; Ensembl ENSG00000114978; NCBI Gene 55233). It is rank 1 of the 15 most informative probes, with an F-score of 18.66. NCBI Gene summary: The protein encoded by this gene is a component of the Hippo signaling pathway, which controls organ size and tumor growth by enhancing apoptosis. Loss of the encoded protein results in cell proliferation and cancer formation. The encoded protein is also involved in the control of microtubule stability during cytokinesis. Several transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Nov 2015]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/55233"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000114978"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:208655_at",
+      "kind": "gene",
+      "probe": "208655_at",
+      "symbol": "CCNI",
+      "title": "CCNI (probe 208655_at)",
+      "text": "Probe 208655_at measures the gene CCNI (cyclin I [Source:HGNC Symbol;Acc:HGNC:1595]; Ensembl ENSG00000118816; NCBI Gene 10983). It is rank 2 of the 15 most informative probes, with an F-score of 18.29. NCBI Gene summary: The protein encoded by this gene belongs to the highly conserved cyclin family, whose members are characterized by a dramatic periodicity in protein abundance through the cell cycle. Cyclins function as regulators of CDK kinases. Different cyclins exhibit distinct expression and degradation patterns which contribute to the temporal coordination of each mitotic event. This cyclin shows the highest similarity with cyclin G. The transcript of this gene was found to be expressed constantly during cell cycle progression. [provided by RefSeq, Jan 2017]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10983"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000118816"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:201643_x_at",
+      "kind": "gene",
+      "probe": "201643_x_at",
+      "symbol": "KDM3B",
+      "title": "KDM3B (probe 201643_x_at)",
+      "text": "Probe 201643_x_at measures the gene KDM3B (lysine demethylase 3B [Source:HGNC Symbol;Acc:HGNC:1337]; Ensembl ENSG00000120733; NCBI Gene 51780). It is rank 3 of the 15 most informative probes, with an F-score of 18.13. NCBI Gene summary: Predicted to enable chromatin DNA binding activity; histone H3K9 demethylase activity; and transcription coregulator activity. Predicted to be involved in regulation of transcription by RNA polymerase II. Located in nucleoplasm. Implicated in intellectual disability. Biomarker of acute lymphoblastic leukemia; breast cancer; colorectal cancer; and lung non-small cell carcinoma. [provided by Alliance of Genome Resources, Oct 2026]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/51780"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000120733"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:213513_x_at",
+      "kind": "gene",
+      "probe": "213513_x_at",
+      "symbol": "ARPC2",
+      "title": "ARPC2 (probe 213513_x_at)",
+      "text": "Probe 213513_x_at measures the gene ARPC2 (actin related protein 2/3 complex subunit 2 [Source:HGNC Symbol;Acc:HGNC:705]; Ensembl ENSG00000163466; NCBI Gene 10109). It is rank 4 of the 15 most informative probes, with an F-score of 18.12. NCBI Gene summary: This gene encodes one of seven subunits of the human Arp2/3 protein complex. The Arp2/3 protein complex has been implicated in the control of actin polymerization in cells and has been conserved through evolution. The exact role of the protein encoded by this gene, the p34 subunit, has yet to be determined. Two alternatively spliced variants have been characterized to date. Additional alternatively spliced variants have been described but their full length nature has not been determined. [provided by RefSeq, Jul 2008]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/10109"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000163466"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:64474_g_at",
+      "kind": "gene",
+      "probe": "64474_g_at",
+      "symbol": "DGCR8",
+      "title": "DGCR8 (probe 64474_g_at)",
+      "text": "Probe 64474_g_at measures the gene DGCR8 (DGCR8 microprocessor complex subunit [Source:HGNC Symbol;Acc:HGNC:2847]; Ensembl ENSG00000128191; NCBI Gene 54487). It is rank 5 of the 15 most informative probes, with an F-score of 18.11. NCBI Gene summary: This gene encodes a subunit of the microprocessor complex which mediates the biogenesis of microRNAs from the primary microRNA transcript. The encoded protein is a double-stranded RNA binding protein that functions as the non-catalytic subunit of the microprocessor complex. This protein is required for binding the double-stranded RNA substrate and facilitates cleavage of the RNA by the ribonuclease III protein, Drosha. Alternate splicing results in multiple transcript variants. [provided by RefSeq, Jun 2010]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/54487"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000128191"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:53076_at",
+      "kind": "gene",
+      "probe": "53076_at",
+      "symbol": "B4GALT7",
+      "title": "B4GALT7 (probe 53076_at)",
+      "text": "Probe 53076_at measures the gene B4GALT7 (beta-1,4-galactosyltransferase 7 [Source:HGNC Symbol;Acc:HGNC:930]; Ensembl ENSG00000027847; NCBI Gene 11285). It is rank 6 of the 15 most informative probes, with an F-score of 18.11. NCBI Gene summary: This gene is a member of the beta-1,4-galactosyltransferase (beta4GalT) family. Family members encode type II membrane-bound glycoproteins that appear to have exclusive specificity for the donor substrate UDP-galactose. Each beta4GalT member has a distinct function in the biosynthesis of different glycoconjugates and saccharide structures. As type II membrane proteins, they have an N-terminal hydrophobic signal sequence that directs the protein to the Golgi apparatus which then remains uncleaved to function as a transmembrane anchor. The enzyme encoded by this gene attaches the first galactose in the common carbohydrate-protein linkage (GlcA-beta1,3-Gal-beta1,3-Gal-beta1,4-Xyl-beta1-O-Ser) found in proteoglycans. This enzyme differs from other beta4GalTs because it lacks the conserved Cys residues found in beta4GalT1-beta4GalT6 and it is located in cis-Golgi instead of trans-Golgi. Mutations in this gene have been associated with the progeroid form of Ehlers-Danlos syndrome. [provided by RefSeq, Oct 2009]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/11285"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000027847"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:208313_s_at",
+      "kind": "gene",
+      "probe": "208313_s_at",
+      "symbol": "SF1",
+      "title": "SF1 (probe 208313_s_at)",
+      "text": "Probe 208313_s_at measures the gene SF1 (splicing factor 1 [Source:HGNC Symbol;Acc:HGNC:12950]; Ensembl ENSG00000168066; NCBI Gene 2516). It is rank 7 of the 15 most informative probes, with an F-score of 18.11. NCBI Gene summary: The protein encoded by this gene is a transcriptional activator involved in sex determination. The encoded protein binds DNA as a monomer. Defects in this gene are a cause of XY sex reversal with or without adrenal failure as well as adrenocortical insufficiency without ovarian defect. [provided by RefSeq, Jul 2008]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2516"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000168066"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:219445_at",
+      "kind": "gene",
+      "probe": "219445_at",
+      "symbol": "BICRA",
+      "title": "BICRA (probe 219445_at)",
+      "text": "Probe 219445_at measures the gene BICRA (BRD4 interacting chromatin remodeling complex associated protein [Source:HGNC Symbol;Acc:HGNC:4332]; Ensembl ENSG00000063169; NCBI Gene 29998). It is rank 8 of the 15 most informative probes, with an F-score of 18.08. NCBI Gene summary: Enables transcription regulator activator activity. Involved in positive regulation of DNA-templated transcription. Located in nucleus. Part of SWI/SNF complex. Implicated in Coffin-Siris syndrome 12. [provided by Alliance of Genome Resources, Jul 2025]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/29998"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000063169"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:203338_at",
+      "kind": "gene",
+      "probe": "203338_at",
+      "symbol": "PPP2R5E",
+      "title": "PPP2R5E (probe 203338_at)",
+      "text": "Probe 203338_at measures the gene PPP2R5E (protein phosphatase 2 regulatory subunit B'epsilon [Source:HGNC Symbol;Acc:HGNC:9313]; Ensembl ENSG00000154001; NCBI Gene 5529). It is rank 9 of the 15 most informative probes, with an F-score of 18.08. NCBI Gene summary: The protein encoded by this gene belongs to the phosphatase 2A regulatory subunit B family. Protein phosphatase 2A is one of the four major Ser/Thr phosphatases, and it is implicated in the negative control of cell growth and division. It consists of a common heteromeric core enzyme, which is composed of a catalytic subunit and a constant regulatory subunit, that associates with a variety of regulatory subunits. The B regulatory subunit might modulate substrate selectivity and catalytic activity. This gene encodes an epsilon isoform of the regulatory subunit B56 subfamily. Multiple transcript variants encoding several different isoforms have been found for this gene. [provided by RefSeq, Aug 2013]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/5529"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000154001"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:226263_at",
+      "kind": "gene",
+      "probe": "226263_at",
+      "symbol": "SNRNP48",
+      "title": "SNRNP48 (probe 226263_at)",
+      "text": "Probe 226263_at measures the gene SNRNP48 (small nuclear ribonucleoprotein U11/U12 subunit 48 [Source:HGNC Symbol;Acc:HGNC:21368]; Ensembl ENSG00000168566; NCBI Gene 154007). It is rank 10 of the 15 most informative probes, with an F-score of 18.05. NCBI Gene summary: Predicted to be involved in spliceosome conformational change to release U4 (or U4atac) and U1 (or U11). Located in nucleoplasm. Part of U11/U12 snRNP and U12-type precatalytic spliceosome. [provided by Alliance of Genome Resources, Oct 2026]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/154007"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000168566"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:212156_at",
+      "kind": "gene",
+      "probe": "212156_at",
+      "symbol": "VPS39",
+      "title": "VPS39 (probe 212156_at)",
+      "text": "Probe 212156_at measures the gene VPS39 (VPS39 subunit of HOPS complex [Source:HGNC Symbol;Acc:HGNC:20593]; Ensembl ENSG00000166887; NCBI Gene 23339). It is rank 11 of the 15 most informative probes, with an F-score of 18.04. NCBI Gene summary: This gene encodes a protein that may promote clustering and fusion of late endosomes and lysosomes. The protein may also act as an adaptor protein that modulates the transforming growth factor-beta response by coupling the transforming growth factor-beta receptor complex to the Smad pathway. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Jul 2014]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/23339"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000166887"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:218126_at",
+      "kind": "gene",
+      "probe": "218126_at",
+      "symbol": "RMDN3",
+      "title": "RMDN3 (probe 218126_at)",
+      "text": "Probe 218126_at measures the gene RMDN3 (regulator of microtubule dynamics 3 [Source:HGNC Symbol;Acc:HGNC:25550]; Ensembl ENSG00000137824; NCBI Gene 55177). It is rank 12 of the 15 most informative probes, with an F-score of 18.01. NCBI Gene summary: Enables microtubule binding activity. Involved in intracellular calcium ion homeostasis. Located in several cellular components, including intercellular bridge; mitochondrial outer membrane; and spindle. [provided by Alliance of Genome Resources, Jul 2025]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/55177"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000137824"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:212034_s_at",
+      "kind": "gene",
+      "probe": "212034_s_at",
+      "symbol": "EXOC7",
+      "title": "EXOC7 (probe 212034_s_at)",
+      "text": "Probe 212034_s_at measures the gene EXOC7 (exocyst complex component 7 [Source:HGNC Symbol;Acc:HGNC:23214]; Ensembl ENSG00000182473; NCBI Gene 23265). It is rank 13 of the 15 most informative probes, with an F-score of 18.01. NCBI Gene summary: The protein encoded by this gene is a component of the exocyst complex. The exocyst complex plays a critical role in vesicular trafficking and the secretory pathway by targeting post-Golgi vesicles to the plasma membrane. The encoded protein is required for assembly of the exocyst complex and docking of the complex to the plasma membrane. The encoded protein may also play a role in pre-mRNA splicing through interactions with pre-mRNA-processing factor 19. Alternatively spliced transcript variants encoding multiple isoforms have been observed for this gene, and a pseudogene of this gene is located on the long arm of chromosome 4. [provided by RefSeq, Nov 2011]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/23265"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000182473"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:209303_at",
+      "kind": "gene",
+      "probe": "209303_at",
+      "symbol": "NDUFS4",
+      "title": "NDUFS4 (probe 209303_at)",
+      "text": "Probe 209303_at measures the gene NDUFS4 (NADH:ubiquinone oxidoreductase subunit S4 [Source:HGNC Symbol;Acc:HGNC:7711]; Ensembl ENSG00000164258; NCBI Gene 4724). It is rank 14 of the 15 most informative probes, with an F-score of 17.95. NCBI Gene summary: This gene encodes an nuclear-encoded accessory subunit of the mitochondrial membrane respiratory chain NADH dehydrogenase (complex I, or NADH:ubiquinone oxidoreductase). Complex I removes electrons from NADH and passes them to the electron acceptor ubiquinone. Mutations in this gene can cause mitochondrial complex I deficiencies such as Leigh syndrome. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Dec 2015]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4724"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000164258"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "gene:38703_at",
+      "kind": "gene",
+      "probe": "38703_at",
+      "symbol": "DNPEP",
+      "title": "DNPEP (probe 38703_at)",
+      "text": "Probe 38703_at measures the gene DNPEP (aspartyl aminopeptidase [Source:HGNC Symbol;Acc:HGNC:2981]; Ensembl ENSG00000123992; NCBI Gene 23549). It is rank 15 of the 15 most informative probes, with an F-score of 17.94. NCBI Gene summary: The protein encoded by this gene is an aminopeptidase which prefers acidic amino acids, and specifically favors aspartic acid over glutamic acid. It is thought to be a cytosolic protein involved in general metabolism of intracellular proteins. Several transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jan 2016]",
+      "sources": [
+        {
+          "name": "NCBI Gene",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/23549"
+        },
+        {
+          "name": "Ensembl",
+          "url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000123992"
+        },
+        {
+          "name": "g:Profiler probe mapping",
+          "url": "https://biit.cs.ut.ee/gprofiler/convert"
+        }
+      ]
+    },
+    {
+      "id": "finding:shared-signal",
+      "kind": "finding",
+      "title": "The top 15 genes are one shared signal, not 15 clues",
+      "text": "Across the 258 training samples, the 15 most informative probes correlate strongly with each other: pairwise Pearson r from 0.885 to 0.959, mean 0.915, median 0.912, over 105 pairs, and every pair is positively correlated. They carry one shared signal, not 15 independent clues. A prediction must not be read as 15 separate pieces of evidence pointing the same way.",
+      "sources": [
+        {
+          "name": "Computed from the Rahi expression data",
+          "url": "data/rahi/FINAL_balanced_all_expression_V2.csv"
+        }
+      ]
+    },
+    {
+      "id": "model:recipe",
+      "kind": "model",
+      "title": "How the model works",
+      "text": "The model is an AdaBoost classifier with SMOTE, trained on 258 samples (228 ALL, 30 Normal) from the Rahi 2025 ALL dataset. It uses 200 genes selected from 54,675 microarray probes by F-score. Held out over 5 seeds it scored ROC-AUC 0.9834, ALL recall 0.987, Normal recall 0.80, accuracy 0.9654. The decision threshold is P(ALL) >= 0.5: at or above it the call is ALL, below it Normal.",
+      "sources": [
+        {
+          "name": "results/rahi_adaboost_smote_v3.json",
+          "url": "results/rahi_adaboost_smote_v3.json"
+        }
+      ]
+    },
+    {
+      "id": "model:limits",
+      "kind": "limits",
+      "title": "What this model must not be used for",
+      "text": "This is a research model, not a medical device. It predicts ALL only, not AML and not other cancers. It was trained on 258 microarray samples and misses about 1 in 5 normal samples (Normal recall 0.80). Never use it for a clinical decision. Every result must be reviewed by a human.",
+      "sources": [
+        {
+          "name": "README.md limits",
+          "url": "README.md"
+        }
+      ]
+    },
+    {
+      "id": "reading:how-to-read",
+      "kind": "reading",
+      "title": "How to read an explanation",
+      "text": "The genes named in an explanation are the model's most informative probes by F-score, not a diagnosis. A gene value far from its training median is evidence the model weighed, not proof of disease. The model outputs a probability; it does not say why a patient has leukaemia.",
+      "sources": [
+        {
+          "name": "results/rahi_adaboost_smote_v3.json",
+          "url": "results/rahi_adaboost_smote_v3.json"
+        }
+      ]
+    }
+  ]
+}

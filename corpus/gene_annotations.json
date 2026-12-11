@@ -1,0 +1,138 @@
+{
+  "214812_s_at": {
+    "probe": "214812_s_at",
+    "symbol": "MOB1A",
+    "ensembl": "ENSG00000114978",
+    "description": "MOB kinase activator 1A [Source:HGNC Symbol;Acc:HGNC:16015]",
+    "entrez_id": "55233",
+    "ncbi_summary": "The protein encoded by this gene is a component of the Hippo signaling pathway, which controls organ size and tumor growth by enhancing apoptosis. Loss of the encoded protein results in cell proliferation and cancer formation. The encoded protein is also involved in the control of microtubule stability during cytokinesis. Several transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Nov 2015]",
+    "ncbi_name": "MOB1A"
+  },
+  "208655_at": {
+    "probe": "208655_at",
+    "symbol": "CCNI",
+    "ensembl": "ENSG00000118816",
+    "description": "cyclin I [Source:HGNC Symbol;Acc:HGNC:1595]",
+    "entrez_id": "10983",
+    "ncbi_summary": "The protein encoded by this gene belongs to the highly conserved cyclin family, whose members are characterized by a dramatic periodicity in protein abundance through the cell cycle. Cyclins function as regulators of CDK kinases. Different cyclins exhibit distinct expression and degradation patterns which contribute to the temporal coordination of each mitotic event. This cyclin shows the highest similarity with cyclin G. The transcript of this gene was found to be expressed constantly during cell cycle progression. [provided by RefSeq, Jan 2017]",
+    "ncbi_name": "CCNI"
+  },
+  "201643_x_at": {
+    "probe": "201643_x_at",
+    "symbol": "KDM3B",
+    "ensembl": "ENSG00000120733",
+    "description": "lysine demethylase 3B [Source:HGNC Symbol;Acc:HGNC:1337]",
+    "entrez_id": "51780",
+    "ncbi_summary": "Predicted to enable chromatin DNA binding activity; histone H3K9 demethylase activity; and transcription coregulator activity. Predicted to be involved in regulation of transcription by RNA polymerase II. Located in nucleoplasm. Implicated in intellectual disability. Biomarker of acute lymphoblastic leukemia; breast cancer; colorectal cancer; and lung non-small cell carcinoma. [provided by Alliance of Genome Resources, Oct 2026]",
+    "ncbi_name": "KDM3B"
+  },
+  "213513_x_at": {
+    "probe": "213513_x_at",
+    "symbol": "ARPC2",
+    "ensembl": "ENSG00000163466",
+    "description": "actin related protein 2/3 complex subunit 2 [Source:HGNC Symbol;Acc:HGNC:705]",
+    "entrez_id": "10109",
+    "ncbi_summary": "This gene encodes one of seven subunits of the human Arp2/3 protein complex. The Arp2/3 protein complex has been implicated in the control of actin polymerization in cells and has been conserved through evolution. The exact role of the protein encoded by this gene, the p34 subunit, has yet to be determined. Two alternatively spliced variants have been characterized to date. Additional alternatively spliced variants have been described but their full length nature has not been determined. [provided by RefSeq, Jul 2008]",
+    "ncbi_name": "ARPC2"
+  },
+  "64474_g_at": {
+    "probe": "64474_g_at",
+    "symbol": "DGCR8",
+    "ensembl": "ENSG00000128191",
+    "description": "DGCR8 microprocessor complex subunit [Source:HGNC Symbol;Acc:HGNC:2847]",
+    "entrez_id": "54487",
+    "ncbi_summary": "This gene encodes a subunit of the microprocessor complex which mediates the biogenesis of microRNAs from the primary microRNA transcript. The encoded protein is a double-stranded RNA binding protein that functions as the non-catalytic subunit of the microprocessor complex. This protein is required for binding the double-stranded RNA substrate and facilitates cleavage of the RNA by the ribonuclease III protein, Drosha. Alternate splicing results in multiple transcript variants. [provided by RefSeq, Jun 2010]",
+    "ncbi_name": "DGCR8"
+  },
+  "53076_at": {
+    "probe": "53076_at",
+    "symbol": "B4GALT7",
+    "ensembl": "ENSG00000027847",
+    "description": "beta-1,4-galactosyltransferase 7 [Source:HGNC Symbol;Acc:HGNC:930]",
+    "entrez_id": "11285",
+    "ncbi_summary": "This gene is a member of the beta-1,4-galactosyltransferase (beta4GalT) family. Family members encode type II membrane-bound glycoproteins that appear to have exclusive specificity for the donor substrate UDP-galactose. Each beta4GalT member has a distinct function in the biosynthesis of different glycoconjugates and saccharide structures. As type II membrane proteins, they have an N-terminal hydrophobic signal sequence that directs the protein to the Golgi apparatus which then remains uncleaved to function as a transmembrane anchor. The enzyme encoded by this gene attaches the first galactose in the common carbohydrate-protein linkage (GlcA-beta1,3-Gal-beta1,3-Gal-beta1,4-Xyl-beta1-O-Ser) found in proteoglycans. This enzyme differs from other beta4GalTs because it lacks the conserved Cys residues found in beta4GalT1-beta4GalT6 and it is located in cis-Golgi instead of trans-Golgi. Mutations in this gene have been associated with the progeroid form of Ehlers-Danlos syndrome. [provided by RefSeq, Oct 2009]",
+    "ncbi_name": "B4GALT7"
+  },
+  "208313_s_at": {
+    "probe": "208313_s_at",
+    "symbol": "SF1",
+    "ensembl": "ENSG00000168066",
+    "description": "splicing factor 1 [Source:HGNC Symbol;Acc:HGNC:12950]",
+    "entrez_id": "2516",
+    "ncbi_summary": "The protein encoded by this gene is a transcriptional activator involved in sex determination. The encoded protein binds DNA as a monomer. Defects in this gene are a cause of XY sex reversal with or without adrenal failure as well as adrenocortical insufficiency without ovarian defect. [provided by RefSeq, Jul 2008]",
+    "ncbi_name": "NR5A1"
+  },
+  "219445_at": {
+    "probe": "219445_at",
+    "symbol": "BICRA",
+    "ensembl": "ENSG00000063169",
+    "description": "BRD4 interacting chromatin remodeling complex associated protein [Source:HGNC Symbol;Acc:HGNC:4332]",
+    "entrez_id": "29998",
+    "ncbi_summary": "Enables transcription regulator activator activity. Involved in positive regulation of DNA-templated transcription. Located in nucleus. Part of SWI/SNF complex. Implicated in Coffin-Siris syndrome 12. [provided by Alliance of Genome Resources, Jul 2025]",
+    "ncbi_name": "BICRA"
+  },
+  "203338_at": {
+    "probe": "203338_at",
+    "symbol": "PPP2R5E",
+    "ensembl": "ENSG00000154001",
+    "description": "protein phosphatase 2 regulatory subunit B'epsilon [Source:HGNC Symbol;Acc:HGNC:9313]",
+    "entrez_id": "5529",
+    "ncbi_summary": "The protein encoded by this gene belongs to the phosphatase 2A regulatory subunit B family. Protein phosphatase 2A is one of the four major Ser/Thr phosphatases, and it is implicated in the negative control of cell growth and division. It consists of a common heteromeric core enzyme, which is composed of a catalytic subunit and a constant regulatory subunit, that associates with a variety of regulatory subunits. The B regulatory subunit might modulate substrate selectivity and catalytic activity. This gene encodes an epsilon isoform of the regulatory subunit B56 subfamily. Multiple transcript variants encoding several different isoforms have been found for this gene. [provided by RefSeq, Aug 2013]",
+    "ncbi_name": "PPP2R5E"
+  },
+  "226263_at": {
+    "probe": "226263_at",
+    "symbol": "SNRNP48",
+    "ensembl": "ENSG00000168566",
+    "description": "small nuclear ribonucleoprotein U11/U12 subunit 48 [Source:HGNC Symbol;Acc:HGNC:21368]",
+    "entrez_id": "154007",
+    "ncbi_summary": "Predicted to be involved in spliceosome conformational change to release U4 (or U4atac) and U1 (or U11). Located in nucleoplasm. Part of U11/U12 snRNP and U12-type precatalytic spliceosome. [provided by Alliance of Genome Resources, Oct 2026]",
+    "ncbi_name": "SNRNP48"
+  },
+  "212156_at": {
+    "probe": "212156_at",
+    "symbol": "VPS39",
+    "ensembl": "ENSG00000166887",
+    "description": "VPS39 subunit of HOPS complex [Source:HGNC Symbol;Acc:HGNC:20593]",
+    "entrez_id": "23339",
+    "ncbi_summary": "This gene encodes a protein that may promote clustering and fusion of late endosomes and lysosomes. The protein may also act as an adaptor protein that modulates the transforming growth factor-beta response by coupling the transforming growth factor-beta receptor complex to the Smad pathway. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Jul 2014]",
+    "ncbi_name": "VPS39"
+  },
+  "218126_at": {
+    "probe": "218126_at",
+    "symbol": "RMDN3",
+    "ensembl": "ENSG00000137824",
+    "description": "regulator of microtubule dynamics 3 [Source:HGNC Symbol;Acc:HGNC:25550]",
+    "entrez_id": "55177",
+    "ncbi_summary": "Enables microtubule binding activity. Involved in intracellular calcium ion homeostasis. Located in several cellular components, including intercellular bridge; mitochondrial outer membrane; and spindle. [provided by Alliance of Genome Resources, Jul 2025]",
+    "ncbi_name": "RMDN3"
+  },
+  "212034_s_at": {
+    "probe": "212034_s_at",
+    "symbol": "EXOC7",
+    "ensembl": "ENSG00000182473",
+    "description": "exocyst complex component 7 [Source:HGNC Symbol;Acc:HGNC:23214]",
+    "entrez_id": "23265",
+    "ncbi_summary": "The protein encoded by this gene is a component of the exocyst complex. The exocyst complex plays a critical role in vesicular trafficking and the secretory pathway by targeting post-Golgi vesicles to the plasma membrane. The encoded protein is required for assembly of the exocyst complex and docking of the complex to the plasma membrane. The encoded protein may also play a role in pre-mRNA splicing through interactions with pre-mRNA-processing factor 19. Alternatively spliced transcript variants encoding multiple isoforms have been observed for this gene, and a pseudogene of this gene is located on the long arm of chromosome 4. [provided by RefSeq, Nov 2011]",
+    "ncbi_name": "EXOC7"
+  },
+  "209303_at": {
+    "probe": "209303_at",
+    "symbol": "NDUFS4",
+    "ensembl": "ENSG00000164258",
+    "description": "NADH:ubiquinone oxidoreductase subunit S4 [Source:HGNC Symbol;Acc:HGNC:7711]",
+    "entrez_id": "4724",
+    "ncbi_summary": "This gene encodes an nuclear-encoded accessory subunit of the mitochondrial membrane respiratory chain NADH dehydrogenase (complex I, or NADH:ubiquinone oxidoreductase). Complex I removes electrons from NADH and passes them to the electron acceptor ubiquinone. Mutations in this gene can cause mitochondrial complex I deficiencies such as Leigh syndrome. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Dec 2015]",
+    "ncbi_name": "NDUFS4"
+  },
+  "38703_at": {
+    "probe": "38703_at",
+    "symbol": "DNPEP",
+    "ensembl": "ENSG00000123992",
+    "description": "aspartyl aminopeptidase [Source:HGNC Symbol;Acc:HGNC:2981]",
+    "entrez_id": "23549",
+    "ncbi_summary": "The protein encoded by this gene is an aminopeptidase which prefers acidic amino acids, and specifically favors aspartic acid over glutamic acid. It is thought to be a cytosolic protein involved in general metabolism of intracellular proteins. Several transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jan 2016]",
+    "ncbi_name": "DNPEP"
+  },
+  "_provenance": "Probe->gene mapping: g:Profiler convert API (Ensembl/HGNC), 2026-12-11. Summaries: NCBI Gene E-utilities esearch+esummary, 2026-12-11. Probe 203338_at also maps to a PPP2R5E pseudogene (ENSG00000224155); the HGNC-symbol entry PPP2R5E is used."
+}
