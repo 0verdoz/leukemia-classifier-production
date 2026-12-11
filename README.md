@@ -36,8 +36,8 @@ Leukaemia (ALL); the TCGA repo predicts Acute Myeloid Leukaemia (AML).
 ## Quickstart - how to run
 
 ```bash
-git clone https://github.com/0verdoz/leukemia-classifier.git
-cd leukemia-classifier
+git clone https://github.com/0verdoz/leukemia-classifier-production.git
+cd leukemia-classifier-production
 python3 -m venv venv
 venv/bin/pip install -r requirements.txt
 
@@ -436,7 +436,7 @@ flowchart TD
 ## Project layout
 
 ```
-leukemia-classifier/
+leukemia-classifier-production/
 ├── README.md                  this file
 ├── COMPARISON.md              Rahi vs TCGA+GTEx, pros/cons, why either works better
 ├── RAHI_DEEP_DIVE.md          Rahi deep-dive findings
