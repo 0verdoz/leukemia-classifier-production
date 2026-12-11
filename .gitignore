@@ -1,0 +1,24 @@
+# Data (Rahi: CC-BY-NC-ND 4.0 - never redistribute; fetch it yourself)
+data/
+# Virtual environment
+venv/
+__pycache__/
+*.py[cod]
+# Saved models (refit from the raw data with src/train_*.py)
+*.pkl
+# The frozen champion artifact (123 MB) cannot be pushed to GitHub
+# (100 MB file limit). Rebuild it with src/freeze_champion.py after
+# downloading the data. The small runtime files in models/
+# (gene space, drift reference) ARE tracked.
+models/*.joblib
+# Pipeline run outputs (hundreds of MB of run artifacts)
+results/pipeline_runs/
+# MLflow local tracking (SQLite db + artifact store)
+mlruns/
+mlflow.db
+# Airflow local metadata db + logs (Day 3)
+airflow_home/
+# DVC cache (Day 3) - the .dvc files are tracked, the cache is not
+.dvc/cache/
+# OS / editor
+.DS_Store

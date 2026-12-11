@@ -1,0 +1,10 @@
+# Keep the Docker build context small: the data directory is 1.4 GB,
+# the venv 2.8 GB, mlruns 372 MB - none of it belongs in the image.
+venv/
+.git/
+__pycache__/
+*.pyc
+data/
+mlruns/
+mlflow.db
+models/*.pkl
