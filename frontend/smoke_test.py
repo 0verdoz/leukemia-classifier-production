@@ -9,6 +9,7 @@
    predictions still returned.
 """
 
+import os
 import re
 import urllib.parse
 import urllib.request
@@ -16,7 +17,7 @@ import urllib.request
 import pandas as pd
 
 BASE = "http://127.0.0.1:5000"
-ROOT = "/home/hatch/workspace/github/leukemia-classifier"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 html = urllib.request.urlopen(BASE + "/").read().decode()
 assert "Leukaemia classifier" in html, "index did not render"
