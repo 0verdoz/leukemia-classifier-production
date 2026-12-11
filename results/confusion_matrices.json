@@ -1,0 +1,2927 @@
+{
+  "positive_class": "ALL (1 = ALL, 0 = Normal)",
+  "threshold": 0.5,
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    99
+  ],
+  "test_size_per_seed": {
+    "n": 52,
+    "n_ALL": 46,
+    "n_Normal": 6
+  },
+  "held_out_pooled": {
+    "random_forest__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 4,
+          "TN": 2,
+          "FN": 0,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 5,
+          "TN": 1,
+          "FN": 1,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        }
+      ],
+      "pooled": {
+        "TP": 228,
+        "FP": 16,
+        "TN": 14,
+        "FN": 2,
+        "n": 260,
+        "correct": 242,
+        "accuracy": 0.9308
+      }
+    },
+    "random_forest__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        }
+      ],
+      "pooled": {
+        "TP": 228,
+        "FP": 12,
+        "TN": 18,
+        "FN": 2,
+        "n": 260,
+        "correct": 246,
+        "accuracy": 0.9462
+      }
+    },
+    "gradient_boosting__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 44,
+          "FP": 3,
+          "TN": 3,
+          "FN": 2,
+          "n": 52,
+          "correct": 47,
+          "accuracy": 0.9038
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 44,
+          "FP": 2,
+          "TN": 4,
+          "FN": 2,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 44,
+          "FP": 2,
+          "TN": 4,
+          "FN": 2,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 46,
+          "FP": 1,
+          "TN": 5,
+          "FN": 0,
+          "n": 52,
+          "correct": 51,
+          "accuracy": 0.9808
+        }
+      ],
+      "pooled": {
+        "TP": 223,
+        "FP": 10,
+        "TN": 20,
+        "FN": 7,
+        "n": 260,
+        "correct": 243,
+        "accuracy": 0.9346
+      }
+    },
+    "gradient_boosting__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 43,
+          "FP": 3,
+          "TN": 3,
+          "FN": 3,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 45,
+          "FP": 1,
+          "TN": 5,
+          "FN": 1,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 0,
+          "TN": 6,
+          "FN": 0,
+          "n": 52,
+          "correct": 52,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 226,
+        "FP": 8,
+        "TN": 22,
+        "FN": 4,
+        "n": 260,
+        "correct": 248,
+        "accuracy": 0.9538
+      }
+    },
+    "logistic_regression__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 22,
+          "FP": 0,
+          "TN": 6,
+          "FN": 24,
+          "n": 52,
+          "correct": 28,
+          "accuracy": 0.5385
+        },
+        {
+          "TP": 28,
+          "FP": 0,
+          "TN": 6,
+          "FN": 18,
+          "n": 52,
+          "correct": 34,
+          "accuracy": 0.6538
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 96,
+        "FP": 0,
+        "TN": 30,
+        "FN": 134,
+        "n": 260,
+        "correct": 126,
+        "accuracy": 0.4846
+      }
+    },
+    "logistic_regression__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 27,
+          "FP": 0,
+          "TN": 6,
+          "FN": 19,
+          "n": 52,
+          "correct": 33,
+          "accuracy": 0.6346
+        },
+        {
+          "TP": 28,
+          "FP": 0,
+          "TN": 6,
+          "FN": 18,
+          "n": 52,
+          "correct": 34,
+          "accuracy": 0.6538
+        },
+        {
+          "TP": 22,
+          "FP": 0,
+          "TN": 6,
+          "FN": 24,
+          "n": 52,
+          "correct": 28,
+          "accuracy": 0.5385
+        },
+        {
+          "TP": 19,
+          "FP": 0,
+          "TN": 6,
+          "FN": 27,
+          "n": 52,
+          "correct": 25,
+          "accuracy": 0.4808
+        },
+        {
+          "TP": 21,
+          "FP": 0,
+          "TN": 6,
+          "FN": 25,
+          "n": 52,
+          "correct": 27,
+          "accuracy": 0.5192
+        }
+      ],
+      "pooled": {
+        "TP": 117,
+        "FP": 0,
+        "TN": 30,
+        "FN": 113,
+        "n": 260,
+        "correct": 147,
+        "accuracy": 0.5654
+      }
+    },
+    "gaussian_nb__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 27,
+          "FP": 0,
+          "TN": 6,
+          "FN": 19,
+          "n": 52,
+          "correct": 33,
+          "accuracy": 0.6346
+        },
+        {
+          "TP": 30,
+          "FP": 0,
+          "TN": 6,
+          "FN": 16,
+          "n": 52,
+          "correct": 36,
+          "accuracy": 0.6923
+        },
+        {
+          "TP": 25,
+          "FP": 0,
+          "TN": 6,
+          "FN": 21,
+          "n": 52,
+          "correct": 31,
+          "accuracy": 0.5962
+        },
+        {
+          "TP": 24,
+          "FP": 0,
+          "TN": 6,
+          "FN": 22,
+          "n": 52,
+          "correct": 30,
+          "accuracy": 0.5769
+        },
+        {
+          "TP": 26,
+          "FP": 0,
+          "TN": 6,
+          "FN": 20,
+          "n": 52,
+          "correct": 32,
+          "accuracy": 0.6154
+        }
+      ],
+      "pooled": {
+        "TP": 132,
+        "FP": 0,
+        "TN": 30,
+        "FN": 98,
+        "n": 260,
+        "correct": 162,
+        "accuracy": 0.6231
+      }
+    },
+    "gaussian_nb__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 27,
+          "FP": 0,
+          "TN": 6,
+          "FN": 19,
+          "n": 52,
+          "correct": 33,
+          "accuracy": 0.6346
+        },
+        {
+          "TP": 30,
+          "FP": 0,
+          "TN": 6,
+          "FN": 16,
+          "n": 52,
+          "correct": 36,
+          "accuracy": 0.6923
+        },
+        {
+          "TP": 25,
+          "FP": 0,
+          "TN": 6,
+          "FN": 21,
+          "n": 52,
+          "correct": 31,
+          "accuracy": 0.5962
+        },
+        {
+          "TP": 24,
+          "FP": 0,
+          "TN": 6,
+          "FN": 22,
+          "n": 52,
+          "correct": 30,
+          "accuracy": 0.5769
+        },
+        {
+          "TP": 26,
+          "FP": 0,
+          "TN": 6,
+          "FN": 20,
+          "n": 52,
+          "correct": 32,
+          "accuracy": 0.6154
+        }
+      ],
+      "pooled": {
+        "TP": 132,
+        "FP": 0,
+        "TN": 30,
+        "FN": 98,
+        "n": 260,
+        "correct": 162,
+        "accuracy": 0.6231
+      }
+    },
+    "adaboost__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 44,
+          "FP": 2,
+          "TN": 4,
+          "FN": 2,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 46,
+          "FP": 1,
+          "TN": 5,
+          "FN": 0,
+          "n": 52,
+          "correct": 51,
+          "accuracy": 0.9808
+        },
+        {
+          "TP": 46,
+          "FP": 3,
+          "TN": 3,
+          "FN": 0,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        }
+      ],
+      "pooled": {
+        "TP": 227,
+        "FP": 10,
+        "TN": 20,
+        "FN": 3,
+        "n": 260,
+        "correct": 247,
+        "accuracy": 0.95
+      }
+    },
+    "adaboost__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 1,
+          "TN": 5,
+          "FN": 0,
+          "n": 52,
+          "correct": 51,
+          "accuracy": 0.9808
+        },
+        {
+          "TP": 45,
+          "FP": 1,
+          "TN": 5,
+          "FN": 1,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 44,
+          "FP": 2,
+          "TN": 4,
+          "FN": 2,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 46,
+          "FP": 1,
+          "TN": 5,
+          "FN": 0,
+          "n": 52,
+          "correct": 51,
+          "accuracy": 0.9808
+        },
+        {
+          "TP": 46,
+          "FP": 1,
+          "TN": 5,
+          "FN": 0,
+          "n": 52,
+          "correct": 51,
+          "accuracy": 0.9808
+        }
+      ],
+      "pooled": {
+        "TP": 227,
+        "FP": 6,
+        "TN": 24,
+        "FN": 3,
+        "n": 260,
+        "correct": 251,
+        "accuracy": 0.9654
+      }
+    },
+    "xgboost__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 4,
+          "TN": 2,
+          "FN": 0,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 46,
+          "FP": 3,
+          "TN": 3,
+          "FN": 0,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 46,
+          "FP": 5,
+          "TN": 1,
+          "FN": 0,
+          "n": 52,
+          "correct": 47,
+          "accuracy": 0.9038
+        }
+      ],
+      "pooled": {
+        "TP": 228,
+        "FP": 18,
+        "TN": 12,
+        "FN": 2,
+        "n": 260,
+        "correct": 240,
+        "accuracy": 0.9231
+      }
+    },
+    "xgboost__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 44,
+          "FP": 3,
+          "TN": 3,
+          "FN": 2,
+          "n": 52,
+          "correct": 47,
+          "accuracy": 0.9038
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 45,
+          "FP": 0,
+          "TN": 6,
+          "FN": 1,
+          "n": 52,
+          "correct": 51,
+          "accuracy": 0.9808
+        }
+      ],
+      "pooled": {
+        "TP": 226,
+        "FP": 9,
+        "TN": 21,
+        "FN": 4,
+        "n": 260,
+        "correct": 247,
+        "accuracy": 0.95
+      }
+    },
+    "lightgbm__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 3,
+          "TN": 3,
+          "FN": 0,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 1,
+          "TN": 5,
+          "FN": 0,
+          "n": 52,
+          "correct": 51,
+          "accuracy": 0.9808
+        }
+      ],
+      "pooled": {
+        "TP": 228,
+        "FP": 11,
+        "TN": 19,
+        "FN": 2,
+        "n": 260,
+        "correct": 247,
+        "accuracy": 0.95
+      }
+    },
+    "lightgbm__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 3,
+          "TN": 3,
+          "FN": 0,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 44,
+          "FP": 3,
+          "TN": 3,
+          "FN": 2,
+          "n": 52,
+          "correct": 47,
+          "accuracy": 0.9038
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 46,
+          "FP": 0,
+          "TN": 6,
+          "FN": 0,
+          "n": 52,
+          "correct": 52,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 226,
+        "FP": 10,
+        "TN": 20,
+        "FN": 4,
+        "n": 260,
+        "correct": 246,
+        "accuracy": 0.9462
+      }
+    },
+    "voting__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 44,
+          "FP": 2,
+          "TN": 4,
+          "FN": 2,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 46,
+          "FP": 0,
+          "TN": 6,
+          "FN": 0,
+          "n": 52,
+          "correct": 52,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 225,
+        "FP": 8,
+        "TN": 22,
+        "FN": 5,
+        "n": 260,
+        "correct": 247,
+        "accuracy": 0.95
+      }
+    },
+    "voting__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 43,
+          "FP": 3,
+          "TN": 3,
+          "FN": 3,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 45,
+          "FP": 1,
+          "TN": 5,
+          "FN": 1,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 0,
+          "TN": 6,
+          "FN": 0,
+          "n": 52,
+          "correct": 52,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 226,
+        "FP": 8,
+        "TN": 22,
+        "FN": 4,
+        "n": 260,
+        "correct": 248,
+        "accuracy": 0.9538
+      }
+    },
+    "stacking__no_smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 4,
+          "TN": 2,
+          "FN": 0,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 1,
+          "TN": 5,
+          "FN": 0,
+          "n": 52,
+          "correct": 51,
+          "accuracy": 0.9808
+        }
+      ],
+      "pooled": {
+        "TP": 228,
+        "FP": 13,
+        "TN": 17,
+        "FN": 2,
+        "n": 260,
+        "correct": 245,
+        "accuracy": 0.9423
+      }
+    },
+    "stacking__smote": {
+      "method": "refit (exact v2/v3 recipe)",
+      "refit_matches_recorded": true,
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 3,
+          "TN": 3,
+          "FN": 0,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 45,
+          "FP": 3,
+          "TN": 3,
+          "FN": 1,
+          "n": 52,
+          "correct": 48,
+          "accuracy": 0.9231
+        },
+        {
+          "TP": 45,
+          "FP": 2,
+          "TN": 4,
+          "FN": 1,
+          "n": 52,
+          "correct": 49,
+          "accuracy": 0.9423
+        },
+        {
+          "TP": 46,
+          "FP": 2,
+          "TN": 4,
+          "FN": 0,
+          "n": 52,
+          "correct": 50,
+          "accuracy": 0.9615
+        },
+        {
+          "TP": 46,
+          "FP": 0,
+          "TN": 6,
+          "FN": 0,
+          "n": 52,
+          "correct": 52,
+          "accuracy": 1.0
+        }
+      ],
+      "pooled": {
+        "TP": 228,
+        "FP": 10,
+        "TN": 20,
+        "FN": 2,
+        "n": 260,
+        "correct": 248,
+        "accuracy": 0.9538
+      }
+    },
+    "fnn__class_weight": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "fnn__smote": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "rnn__class_weight": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 141,
+        "FP": 12,
+        "TN": 18,
+        "FN": 89,
+        "n": 260,
+        "correct": 159,
+        "accuracy": 0.6115
+      }
+    },
+    "rnn__smote": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "cnn1d__class_weight": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "cnn1d__smote": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "lstm__class_weight": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "lstm__smote": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "gru__class_weight": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "gru__smote": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 17,
+          "FP": 0,
+          "TN": 6,
+          "FN": 29,
+          "n": 52,
+          "correct": 23,
+          "accuracy": 0.4423
+        },
+        {
+          "TP": 23,
+          "FP": 0,
+          "TN": 6,
+          "FN": 23,
+          "n": 52,
+          "correct": 29,
+          "accuracy": 0.5577
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 14,
+          "FP": 0,
+          "TN": 6,
+          "FN": 32,
+          "n": 52,
+          "correct": 20,
+          "accuracy": 0.3846
+        },
+        {
+          "TP": 18,
+          "FP": 0,
+          "TN": 6,
+          "FN": 28,
+          "n": 52,
+          "correct": 24,
+          "accuracy": 0.4615
+        }
+      ],
+      "pooled": {
+        "TP": 86,
+        "FP": 0,
+        "TN": 30,
+        "FN": 144,
+        "n": 260,
+        "correct": 116,
+        "accuracy": 0.4462
+      }
+    },
+    "transformer__class_weight": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 0,
+          "FP": 0,
+          "TN": 6,
+          "FN": 46,
+          "n": 52,
+          "correct": 6,
+          "accuracy": 0.1154
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 0,
+          "FP": 0,
+          "TN": 6,
+          "FN": 46,
+          "n": 52,
+          "correct": 6,
+          "accuracy": 0.1154
+        }
+      ],
+      "pooled": {
+        "TP": 138,
+        "FP": 18,
+        "TN": 12,
+        "FN": 92,
+        "n": 260,
+        "correct": 150,
+        "accuracy": 0.5769
+      }
+    },
+    "transformer__smote": {
+      "method": "derived from recorded per-seed metrics (exact, verified)",
+      "per_seed": [
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        },
+        {
+          "TP": 46,
+          "FP": 6,
+          "TN": 0,
+          "FN": 0,
+          "n": 52,
+          "correct": 46,
+          "accuracy": 0.8846
+        }
+      ],
+      "pooled": {
+        "TP": 230,
+        "FP": 30,
+        "TN": 0,
+        "FN": 0,
+        "n": 260,
+        "correct": 230,
+        "accuracy": 0.8846
+      }
+    }
+  },
+  "logo": {
+    "note": "GSE13159 cannot be held out: all 30 Normal samples live there, so a training fold without it has no Normal class. Every other held-out study is ALL-only, so its matrix is TP = n, FN = 0, FP = TN = 0 when every sample is caught.",
+    "seed": 42,
+    "held_out_studies": [
+      "GSE11877",
+      "GSE13351",
+      "GSE19475",
+      "GSE26713",
+      "GSE28460",
+      "GSE60926",
+      "GSE79533"
+    ],
+    "per_config": {
+      "adaboost__no_smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "adaboost__smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "gradient_boosting__no_smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "gradient_boosting__smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "random_forest__no_smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "random_forest__smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "xgboost__no_smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "xgboost__smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "lightgbm__no_smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "lightgbm__smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "logistic_regression__no_smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 20,
+            "n": 20,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "GSE19475": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 4,
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "GSE26713": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 15,
+            "n": 15,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 8,
+            "n": 8,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 91,
+          "FP": 0,
+          "TN": 0,
+          "FN": 47,
+          "n": 138,
+          "correct": 91,
+          "accuracy": 0.6594
+        }
+      },
+      "logistic_regression__smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 20,
+            "n": 20,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "GSE19475": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 4,
+            "n": 4,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "GSE26713": {
+            "TP": 0,
+            "FP": 0,
+            "TN": 0,
+            "FN": 15,
+            "n": 15,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 99,
+          "FP": 0,
+          "TN": 0,
+          "FN": 39,
+          "n": 138,
+          "correct": 99,
+          "accuracy": 0.7174
+        }
+      },
+      "gaussian_nb__no_smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      },
+      "gaussian_nb__smote": {
+        "per_study": {
+          "GSE11877": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE13159": {
+            "skipped": "cannot train: no Normal samples in the training fold"
+          },
+          "GSE13351": {
+            "TP": 20,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 20,
+            "correct": 20,
+            "accuracy": 1.0
+          },
+          "GSE19475": {
+            "TP": 4,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 4,
+            "correct": 4,
+            "accuracy": 1.0
+          },
+          "GSE26713": {
+            "TP": 15,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 15,
+            "correct": 15,
+            "accuracy": 1.0
+          },
+          "GSE28460": {
+            "TP": 14,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 14,
+            "correct": 14,
+            "accuracy": 1.0
+          },
+          "GSE60926": {
+            "TP": 8,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 8,
+            "correct": 8,
+            "accuracy": 1.0
+          },
+          "GSE79533": {
+            "TP": 63,
+            "FP": 0,
+            "TN": 0,
+            "FN": 0,
+            "n": 63,
+            "correct": 63,
+            "accuracy": 1.0
+          }
+        },
+        "pooled": {
+          "TP": 138,
+          "FP": 0,
+          "TN": 0,
+          "FN": 0,
+          "n": 138,
+          "correct": 138,
+          "accuracy": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "normals_per_geo": {
+    "GSE11877": {
+      "n": 14,
+      "normal": 0,
+      "ALL": 14
+    },
+    "GSE13159": {
+      "n": 120,
+      "normal": 30,
+      "ALL": 90
+    },
+    "GSE13351": {
+      "n": 20,
+      "normal": 0,
+      "ALL": 20
+    },
+    "GSE19475": {
+      "n": 4,
+      "normal": 0,
+      "ALL": 4
+    },
+    "GSE26713": {
+      "n": 15,
+      "normal": 0,
+      "ALL": 15
+    },
+    "GSE28460": {
+      "n": 14,
+      "normal": 0,
+      "ALL": 14
+    },
+    "GSE60926": {
+      "n": 8,
+      "normal": 0,
+      "ALL": 8
+    },
+    "GSE79533": {
+      "n": 63,
+      "normal": 0,
+      "ALL": 63
+    }
+  },
+  "multi_seed": {
+    "random_forest": {
+      "per_seed": [
+        {
+          "accuracy": 0.9231,
+          "recall_ALL": 1.0,
+          "recall_Normal": 0.3333,
+          "precision_ALL": 0.92,
+          "roc_auc": 0.9891
+        },
+        {
+          "accuracy": 0.8846,
+          "recall_ALL": 0.9783,
+          "recall_Normal": 0.1667,
+          "precision_ALL": 0.9,
+          "roc_auc": 0.9783
+        },
+        {
+          "accuracy": 0.9231,
+          "recall_ALL": 0.9783,
+          "recall_Normal": 0.5,
+          "precision_ALL": 0.9375,
+          "roc_auc": 0.9583
+        },
+        {
+          "accuracy": 0.9423,
+          "recall_ALL": 1.0,
+          "recall_Normal": 0.5,
+          "precision_ALL": 0.9388,
+          "roc_auc": 0.9837
+        },
+        {
+          "accuracy": 0.9231,
+          "recall_ALL": 1.0,
+          "recall_Normal": 0.3333,
+          "precision_ALL": 0.92,
+          "roc_auc": 1.0
+        }
+      ],
+      "aggregate": {
+        "accuracy": {
+          "mean": 0.9192,
+          "std": 0.0188,
+          "min": 0.8846,
+          "max": 0.9423
+        },
+        "roc_auc": {
+          "mean": 0.9819,
+          "std": 0.0138,
+          "min": 0.9583,
+          "max": 1.0
+        },
+        "recall_ALL": {
+          "mean": 0.9913,
+          "std": 0.0106,
+          "min": 0.9783,
+          "max": 1.0
+        },
+        "recall_Normal": {
+          "mean": 0.3667,
+          "std": 0.1247,
+          "min": 0.1667,
+          "max": 0.5
+        }
+      }
+    },
+    "gradient_boosting": {
+      "per_seed": [
+        {
+          "accuracy": 0.9038,
+          "recall_ALL": 0.9565,
+          "recall_Normal": 0.5,
+          "precision_ALL": 0.9362,
+          "roc_auc": 0.9746
+        },
+        {
+          "accuracy": 0.9423,
+          "recall_ALL": 0.9783,
+          "recall_Normal": 0.6667,
+          "precision_ALL": 0.9574,
+          "roc_auc": 0.9674
+        },
+        {
+          "accuracy": 0.9231,
+          "recall_ALL": 0.9565,
+          "recall_Normal": 0.6667,
+          "precision_ALL": 0.9565,
+          "roc_auc": 0.9348
+        },
+        {
+          "accuracy": 0.9231,
+          "recall_ALL": 0.9565,
+          "recall_Normal": 0.6667,
+          "precision_ALL": 0.9565,
+          "roc_auc": 0.9493
+        },
+        {
+          "accuracy": 0.9808,
+          "recall_ALL": 1.0,
+          "recall_Normal": 0.8333,
+          "precision_ALL": 0.9787,
+          "roc_auc": 1.0
+        }
+      ],
+      "aggregate": {
+        "accuracy": {
+          "mean": 0.9346,
+          "std": 0.0261,
+          "min": 0.9038,
+          "max": 0.9808
+        },
+        "roc_auc": {
+          "mean": 0.9652,
+          "std": 0.0223,
+          "min": 0.9348,
+          "max": 1.0
+        },
+        "recall_ALL": {
+          "mean": 0.9696,
+          "std": 0.0174,
+          "min": 0.9565,
+          "max": 1.0
+        },
+        "recall_Normal": {
+          "mean": 0.6667,
+          "std": 0.1054,
+          "min": 0.5,
+          "max": 0.8333
+        }
+      }
+    },
+    "logistic_regression": {
+      "per_seed": [
+        {
+          "accuracy": 0.5385,
+          "recall_ALL": 0.4783,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 0.7246
+        },
+        {
+          "accuracy": 0.6538,
+          "recall_ALL": 0.6087,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 0.7899
+        },
+        {
+          "accuracy": 0.3846,
+          "recall_ALL": 0.3043,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 0.692
+        },
+        {
+          "accuracy": 0.3846,
+          "recall_ALL": 0.3043,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 0.8297
+        },
+        {
+          "accuracy": 0.4615,
+          "recall_ALL": 0.3913,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 0.7681
+        }
+      ],
+      "aggregate": {
+        "accuracy": {
+          "mean": 0.4846,
+          "std": 0.102,
+          "min": 0.3846,
+          "max": 0.6538
+        },
+        "roc_auc": {
+          "mean": 0.7609,
+          "std": 0.0484,
+          "min": 0.692,
+          "max": 0.8297
+        },
+        "recall_ALL": {
+          "mean": 0.4174,
+          "std": 0.1154,
+          "min": 0.3043,
+          "max": 0.6087
+        },
+        "recall_Normal": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      }
+    }
+  },
+  "repeated_cv": {
+    "random_forest": {
+      "roc_auc_mean": 0.9737,
+      "roc_auc_std": 0.0245,
+      "roc_auc_min": 0.9,
+      "roc_auc_max": 1.0
+    },
+    "gradient_boosting": {
+      "roc_auc_mean": 0.9614,
+      "roc_auc_std": 0.0316,
+      "roc_auc_min": 0.8667,
+      "roc_auc_max": 0.9964
+    }
+  },
+  "logo": {
+    "random_forest": {
+      "GSE11877": {
+        "n_test": 14,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE13159": {
+        "n_test": 120,
+        "n_normal_test": 30,
+        "skipped": "cannot train: no Normal samples in the training fold (all 30 controls are in GSE13159)"
+      },
+      "GSE13351": {
+        "n_test": 20,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE19475": {
+        "n_test": 4,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE26713": {
+        "n_test": 15,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE28460": {
+        "n_test": 14,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE60926": {
+        "n_test": 8,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE79533": {
+        "n_test": 63,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      }
+    },
+    "gradient_boosting": {
+      "GSE11877": {
+        "n_test": 14,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE13159": {
+        "n_test": 120,
+        "n_normal_test": 30,
+        "skipped": "cannot train: no Normal samples in the training fold (all 30 controls are in GSE13159)"
+      },
+      "GSE13351": {
+        "n_test": 20,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE19475": {
+        "n_test": 4,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE26713": {
+        "n_test": 15,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE28460": {
+        "n_test": 14,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE60926": {
+        "n_test": 8,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      },
+      "GSE79533": {
+        "n_test": 63,
+        "n_normal_test": 0,
+        "accuracy": 1.0,
+        "recall_ALL": 1.0,
+        "recall_Normal": 0.0,
+        "precision_ALL": 1.0,
+        "roc_auc": null
+      }
+    }
+  },
+  "per_subtype_rf_oof": {
+    "ALL_E2A_PBX1": {
+      "n": 25,
+      "recall": 1.0
+    },
+    "ALL_Hyperdiploid": {
+      "n": 40,
+      "recall": 1.0
+    },
+    "ALL_MLL_rearranged": {
+      "n": 20,
+      "recall": 1.0
+    },
+    "ALL_Ph_positive": {
+      "n": 18,
+      "recall": 1.0
+    },
+    "ALL_TEL_AML1": {
+      "n": 40,
+      "recall": 1.0
+    },
+    "ALL_other": {
+      "n": 25,
+      "recall": 1.0
+    },
+    "B_ALL": {
+      "n": 30,
+      "recall": 0.9333
+    },
+    "Normal": {
+      "n": 30,
+      "recall": 0.3333
+    },
+    "T_ALL": {
+      "n": 30,
+      "recall": 1.0
+    }
+  },
+  "thresholds": {
+    "0.3": {
+      "accuracy": 0.8953,
+      "recall_ALL": 1.0,
+      "recall_Normal": 0.1,
+      "precision_ALL": 0.8941,
+      "roc_auc": 0.9711,
+      "f1_ALL": 0.9441
+    },
+    "0.4": {
+      "accuracy": 0.9147,
+      "recall_ALL": 0.9956,
+      "recall_Normal": 0.3,
+      "precision_ALL": 0.9153,
+      "roc_auc": 0.9711,
+      "f1_ALL": 0.9538
+    },
+    "0.5": {
+      "accuracy": 0.9147,
+      "recall_ALL": 0.9912,
+      "recall_Normal": 0.3333,
+      "precision_ALL": 0.9187,
+      "roc_auc": 0.9711,
+      "f1_ALL": 0.9536
+    },
+    "0.6": {
+      "accuracy": 0.938,
+      "recall_ALL": 0.9825,
+      "recall_Normal": 0.6,
+      "precision_ALL": 0.9492,
+      "roc_auc": 0.9711,
+      "f1_ALL": 0.9656
+    },
+    "0.7": {
+      "accuracy": 0.9457,
+      "recall_ALL": 0.9781,
+      "recall_Normal": 0.7,
+      "precision_ALL": 0.9612,
+      "roc_auc": 0.9711,
+      "f1_ALL": 0.9696
+    }
+  },
+  "feature_stability": {
+    "genes_in_all_5_seeds": 98,
+    "genes_in_any_seed": 366,
+    "per_seed_n": [
+      200,
+      200,
+      200,
+      200,
+      200
+    ]
+  },
+  "top_genes_rf_full_fit": [
+    {
+      "gene": "211285_s_at",
+      "importance": 0.0773
+    },
+    {
+      "gene": "203449_s_at",
+      "importance": 0.0698
+    },
+    {
+      "gene": "207186_s_at",
+      "importance": 0.0412
+    },
+    {
+      "gene": "218059_at",
+      "importance": 0.0371
+    },
+    {
+      "gene": "200814_at",
+      "importance": 0.0339
+    },
+    {
+      "gene": "220755_s_at",
+      "importance": 0.0295
+    },
+    {
+      "gene": "243801_x_at",
+      "importance": 0.0226
+    },
+    {
+      "gene": "222436_s_at",
+      "importance": 0.0223
+    },
+    {
+      "gene": "226823_at",
+      "importance": 0.0211
+    },
+    {
+      "gene": "219981_x_at",
+      "importance": 0.0205
+    },
+    {
+      "gene": "1555844_s_at",
+      "importance": 0.017
+    },
+    {
+      "gene": "203338_at",
+      "importance": 0.0169
+    },
+    {
+      "gene": "1569594_a_at",
+      "importance": 0.0168
+    },
+    {
+      "gene": "200902_at",
+      "importance": 0.0157
+    },
+    {
+      "gene": "225117_at",
+      "importance": 0.0153
+    },
+    {
+      "gene": "226947_at",
+      "importance": 0.0147
+    },
+    {
+      "gene": "200007_at",
+      "importance": 0.0128
+    },
+    {
+      "gene": "213893_x_at",
+      "importance": 0.0128
+    },
+    {
+      "gene": "208854_s_at",
+      "importance": 0.0125
+    },
+    {
+      "gene": "214526_x_at",
+      "importance": 0.0123
+    }
+  ],
+  "within_gse13159": {
+    "random_forest": {
+      "per_seed": [
+        {
+          "accuracy": 0.9583,
+          "recall_ALL": 1.0,
+          "recall_Normal": 0.8333,
+          "precision_ALL": 0.9474,
+          "roc_auc": 1.0
+        },
+        {
+          "accuracy": 0.9167,
+          "recall_ALL": 0.9444,
+          "recall_Normal": 0.8333,
+          "precision_ALL": 0.9444,
+          "roc_auc": 0.9537
+        },
+        {
+          "accuracy": 0.9583,
+          "recall_ALL": 0.9444,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 0.9815
+        },
+        {
+          "accuracy": 0.9583,
+          "recall_ALL": 1.0,
+          "recall_Normal": 0.8333,
+          "precision_ALL": 0.9474,
+          "roc_auc": 1.0
+        },
+        {
+          "accuracy": 0.9167,
+          "recall_ALL": 1.0,
+          "recall_Normal": 0.6667,
+          "precision_ALL": 0.9,
+          "roc_auc": 1.0
+        }
+      ],
+      "aggregate": {
+        "accuracy": {
+          "mean": 0.9417,
+          "std": 0.0204
+        },
+        "roc_auc": {
+          "mean": 0.987,
+          "std": 0.0181
+        },
+        "recall_ALL": {
+          "mean": 0.9778,
+          "std": 0.0272
+        },
+        "recall_Normal": {
+          "mean": 0.8333,
+          "std": 0.1054
+        }
+      }
+    },
+    "gradient_boosting": {
+      "per_seed": [
+        {
+          "accuracy": 0.9583,
+          "recall_ALL": 1.0,
+          "recall_Normal": 0.8333,
+          "precision_ALL": 0.9474,
+          "roc_auc": 1.0
+        },
+        {
+          "accuracy": 0.9167,
+          "recall_ALL": 0.8889,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 0.9352
+        },
+        {
+          "accuracy": 0.9583,
+          "recall_ALL": 0.9444,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 1.0
+        },
+        {
+          "accuracy": 1.0,
+          "recall_ALL": 1.0,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 1.0
+        },
+        {
+          "accuracy": 1.0,
+          "recall_ALL": 1.0,
+          "recall_Normal": 1.0,
+          "precision_ALL": 1.0,
+          "roc_auc": 1.0
+        }
+      ],
+      "aggregate": {
+        "accuracy": {
+          "mean": 0.9667,
+          "std": 0.0312
+        },
+        "roc_auc": {
+          "mean": 0.987,
+          "std": 0.0259
+        },
+        "recall_ALL": {
+          "mean": 0.9667,
+          "std": 0.0444
+        },
+        "recall_Normal": {
+          "mean": 0.9667,
+          "std": 0.0667
+        }
+      }
+    }
+  }
+}
