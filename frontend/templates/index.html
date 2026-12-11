@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leukaemia classifier - Rahi ALL model</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main>
+  <h1>Leukaemia classifier</h1>
+  <p class="sub">Acute lymphoblastic leukaemia (ALL) vs normal blood, from gene expression.</p>
+
+  <div class="limits">
+    <strong>Read this first.</strong> This is a research model, not a medical
+    device. It predicts ALL only - not AML, not other cancers. It was trained
+    on 258 microarray samples and misses about 1 in 5 normal samples
+    (Normal recall 0.80). Never use it for a clinical decision.
+  </div>
+
+  <section class="card">
+    <h2>What a patient record actually is</h2>
+    <p>The model reads <strong>gene expression</strong> - how strongly each
+    gene is switched on in a blood sample. Each number you type or upload
+    is one gene's raw microarray intensity, measured on a chip for one
+    probe (for example <code>214812_s_at</code>). In the training data
+    these numbers run from 0 to about 415,000.</p>
+    <ul>
+      <li><strong>Where the numbers come from:</strong> a lab that ran a
+      gene-expression profile (microarray) on a blood or bone-marrow
+      sample, or a public dataset record such as GEO. A routine blood
+      test does not produce them.</li>
+      <li><strong>What they are not:</strong> not a blood count, not
+      haemoglobin or white-cell count, not symptoms, not age or sex.
+      The model cannot use any of those - only gene-expression
+      numbers.</li>
+      <li><strong>The scale matters:</strong> the model was trained on
+      raw intensities. If your numbers are small (roughly 0-20) they are
+      probably log2-transformed - the wrong scale. The upload check
+      flags this; do not convert them yourself.</li>
+      <li><strong>The 15 boxes</strong> are the 15 most informative
+      genes. The placeholder in each box is that gene's median in the
+      training data - a reference for a typical value. Leave a box empty
+      and the model fills it in from the most similar patients, but the
+      more you leave blank, the less the prediction is about this
+      patient.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>The model</h2>
+    <ul>
+      <li><strong>{{ info.name }}</strong></li>
+      <li>Samples: {{ info.samples }}</li>
+      <li>Features: {{ info.genes }}</li>
+      <li>Held-out ROC-AUC: {{ info.roc_auc }} · ALL recall {{ info.recall_all }} · Normal recall {{ info.recall_normal }}</li>
+      <li>Decision threshold: P(ALL) &ge; {{ info.threshold }} &rarr; ALL</li>
+    </ul>
+  </section>
+
+  {% if error %}
+  <div class="error">{{ error }}</div>
+  {% endif %}
+
+  {% if results %}
+  <section class="card results">
+    <h2>Results</h2>
+    {% if filled is defined and filled is not none %}
+    <p>{{ filled }} of the 15 genes below were filled in by you; the rest
+    were filled in from the most similar patients in the training data.</p>
+    {% endif %}
+    <table>
+      <tr><th>Sample</th><th>P(ALL)</th><th>Call</th></tr>
+      {% for r in results %}
+      <tr>
+        <td>{{ r.sample }}</td>
+        <td>{{ r.p_all }}</td>
+        <td class="{{ 'all' if r.call == 'ALL' else 'normal' }}">{{ r.call }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+    {% if report %}
+    <h3>What the ETL did with your file</h3>
+    <ul>
+      <li>{{ report.samples }} sample(s), {{ report.genes_in_file }} gene column(s) in the file</li>
+      <li>{{ report.genes_matched_model }} of the model's 200 genes matched; {{ report.genes_matched }} training genes matched overall</li>
+      <li>{{ report.genes_missing_left_for_imputer }} of the model's 200 genes were missing and filled in from similar patients</li>
+      <li>{{ report.genes_dropped_not_used_by_model }} extra columns dropped</li>
+      <li>{{ report.non_numeric_or_empty_cells }} non-numeric or empty cells</li>
+      <li>Value range in your file: {{ report.value_range[0] }} to {{ report.value_range[1] }}</li>
+    </ul>
+    {% if report.scale_warning %}
+    <div class="warn">{{ report.scale_warning }}</div>
+    {% endif %}
+    {% if report.missing_genes %}
+    <p class="muted">Missing genes (first 20): {{ report.missing_genes | join(', ') }}</p>
+    {% endif %}
+    {% endif %}
+  </section>
+  {% endif %}
+
+  {% if explanations is defined and explanations %}
+  <section class="card">
+    <h2>Why the model called it that</h2>
+    <p class="muted">Extractive explanation: every sentence below is built
+    from the project's own records and cites its source. No language
+    model is involved, and no gene outside the 15 most informative
+    probes is ever named. Drift is not checked yet (Day 5).</p>
+    {% for ex in explanations %}
+    {% if ex %}
+    <h3>{{ ex.sample_id }} &mdash; {{ ex.call }} (P(ALL) = {{ ex.p_all }})</h3>
+    <ul>
+      {% for st in ex.statements %}
+      <li>{{ st.text }} <span class="muted">[{{ st.citations | join(', ') }}]</span></li>
+      {% endfor %}
+    </ul>
+    <p class="muted">Retrieval: {{ ex.retrieval_method }}{% if ex.retrieval_fallback_used %} (one or more passages fetched directly, not retrieved){% endif %} &middot; Drift: {{ ex.drift.status }}</p>
+    {% endif %}
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <section class="card">
+    <h2>1 · Type in a patient record</h2>
+    <p>Enter raw microarray intensities for the 15 most informative genes.
+    Leave a box empty and the model fills that gene in from the most
+    similar patients in the training data. The other genes work the same
+    way - the placeholder shows each gene's training median as a reference
+    for a typical value.</p>
+    <form action="/predict" method="post">
+      <div class="genes">
+        {% for g, f in top_genes %}
+        <label>
+          <span>{{ g }} <em>(F={{ "%.0f"|format(f) }})</em></span>
+          <input type="text" name="gene_{{ g }}" placeholder="median {{ "%.0f"|format(medians[g]) }}" inputmode="decimal">
+        </label>
+        {% endfor %}
+      </div>
+      <label><input type="checkbox" name="explain" value="1"> Include a cited explanation</label>
+      <button type="submit">Predict</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>2 · Or upload a patient table</h2>
+    <p>CSV or TSV, one row per patient, first column the sample ID, other
+    columns gene probe IDs (for example <code>211285_s_at</code>). The ETL
+    matches your columns to the model's genes, fills gaps in from the most
+    similar patients, and reports exactly what it did.</p>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <input type="file" name="file" accept=".csv,.tsv,.txt,.gz">
+      <label><input type="checkbox" name="explain" value="1"> Include a cited explanation for each sample</label>
+      <button type="submit">Upload &amp; predict</button>
+    </form>
+  </section>
+
+  <footer>
+    <p class="muted">Model: Rahi 2025 ALL dataset (Zenodo 17008431), 258 samples.
+    The TCGA+GTEx model is deliberately not served here - it scored a perfect
+    1.0000 by detecting which project a sample came from, not leukaemia.
+    See COMPARISON.md in the project repo.</p>
+  </footer>
+</main>
+</body>
+</html>
