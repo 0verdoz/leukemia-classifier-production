@@ -19,6 +19,7 @@ Exit code 0 = all checks passed.
 
 import io
 import json
+import os
 import re
 import subprocess
 import sys
@@ -29,7 +30,7 @@ import urllib.request
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 import pandas as pd  # noqa: E402
 
-ROOT = "/home/hatch/workspace/github/leukemia-classifier"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "http://127.0.0.1:8001"
 FAILURES = []
 
