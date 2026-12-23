@@ -517,3 +517,10 @@ leukemia-classifier-production/
 
 See [Quickstart - how to run](#quickstart--how-to-run) at the top:
 clone, install, download the data, run the front-end.
+
+
+```
+
+## License
+
+The code in this repository, and any model weights released with it, are available under the MIT License (see LICENSE). The datasets are not covered by this license: the Rahi et al. gene-expression data (Zenodo) remains under its original provider's terms.
