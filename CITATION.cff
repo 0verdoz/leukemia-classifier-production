@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Leukaemia classifier, production system"
+abstract: "Productionised ALL gene-expression classifier: FastAPI, Docker, Airflow, MLflow, Postgres prediction log, drift monitoring, extractive RAG explanations."
+authors:
+  - family-names: "William"
+    given-names: "Michel"
+repository-code: "https://github.com/0verdoz/leukemia-classifier-production"
+license: MIT
